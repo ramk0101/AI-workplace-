@@ -356,6 +356,15 @@ export const WORKSPACE_ITEMS: WorkspaceItem[] = [
 
   // ==================== DEVELOPER TOOLS ====================
   {
+    id: 'agent-qa',
+    name: 'Agent QA',
+    description: 'Source-available QA harness for agent-driven browser and mobile test flows with reviewable evidence.',
+    url: 'https://github.com/vostride/agent-qa',
+    iconName: 'Bug',
+    category: 'developer',
+    tags: ['agent qa', 'testing', 'browser', 'mobile', 'mcp', 'automation']
+  },
+  {
     id: 'github',
     name: 'GitHub',
     description: 'The world\'s largest software development, code hosting, and version control platform.',
